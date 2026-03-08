@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vídeo accesible - DIW tarea 5</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <section>
+            <h1 tabindex="1">Vídeo accesible nivel AA</h1>
+            <h2 tabindex="2">Este vídeo está diseñado para ser 
+                <a href="https://www.w3.org/WAI/standards-guidelines/es#multimedia">accesible</a>
+            </h2>
+        </section>
+    </header>
+
+    <main>
+        <div tabindex="3" class="video-container">
+            <video controls preload="auto" width="640" height="400" poster="img/portada.jpg">
+                <source src="media/Lightyear.mp4" type="video/mp4">
+                <track src="src/subtitulos.vtt" kind="subtitles" srclang="es" label="Español (WebVTT)" default>
+                
+                <p>Tu navegador no soporta el formato del vídeo.</p>
+            </video>
+        </div>
+    </main>
+
+</body>
+</html>
